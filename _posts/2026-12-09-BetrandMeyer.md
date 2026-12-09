@@ -1,10 +1,8 @@
 ---
-title: Betrand Meyer bei Einfach Gelöst
+title: Technik streikt, Erkenntnisse bleiben – Mein Gespräch mit Prof. Bertrand Meyer
 date:   2026-12-09 12:30 +0100
 tags: german agile code ai podcast
 ---
-# Technik streikt, Erkenntnisse bleiben – Mein Gespräch mit Prof. Bertrand Meyer
-
 Hallo zusammen, hier ist Urs und das ist Einfach Gelöst – der Blogpost. 
 Mitte des Jahres hatte ich eine ganz besondere [Podcast-Folge](https://www.it-agile.de/podcast) geplant. Zu Gast war ein  Vordenker der Softwareentwicklung: [Professor Bertrand Meyer](https://bertrandmeyer.com/). Er ist der Erfinder der Programmiersprache Eiffel, Vordenker des Design by Contract, ein strukturierter Kritiker agiler Methoden und Inhaber des berühmten Lehrstuhls an der ETH Zürich in der direkten Nachfolge von Niklaus Wirth.
 
