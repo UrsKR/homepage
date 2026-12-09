@@ -1,3 +1,8 @@
+---
+title: Betrand Meyer bei Einfach Gelöst
+date:   2026-12-09 12:30 +0100
+tags: german agile code ai podcast
+---
 # Technik streikt, Erkenntnisse bleiben – Mein Gespräch mit Prof. Bertrand Meyer
 
 Hallo zusammen, hier ist Urs und das ist Einfach Gelöst – der Blogpost. 
