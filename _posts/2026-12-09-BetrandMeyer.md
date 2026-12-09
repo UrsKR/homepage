@@ -35,10 +35,8 @@ Der dafür nötige Erfahrungsgrad sei allerdings hoch, und wie in diesem Bild di
 
 Zu meiner Überraschung verwarf Meyer eine Analogie, die ich anderswo gehört habe: Der Schritt zur generativen KI sei nicht vergleichbar mit dem historischen Schritt von Assembler zu Hochsprachen. 
 Meyer unterscheidet beim technischen Fortschritt zwei Klassen:
-
-    Ausgleichende Fortschritt: Wie GPS für Taxifahrer. Es hebt Laien auf das Niveau von Experten.
-
-    Verstärkende Fortschritt: Dieser macht zwar jeden etwas besser, verstärkt die Fähigkeiten von Experten aber ungleich mehr.
+* Ausgleichende Fortschritt: Wie GPS für Taxifahrer. Es hebt Laien auf das Niveau von Experten.
+* Verstärkende Fortschritt: Dieser macht zwar jeden etwas besser, verstärkt die Fähigkeiten von Experten aber ungleich mehr.
 
 In diese zweite Klasse ordnet Meyer die generative KI ein. Ein Laie, der ein Problem mit KI-generierter Software lösen will, ist beim ersten komplexeren Fehler hilflos. Wer seine Selbstständigkeit bewahren will, muss zwingend ein tiefes Verständnis der Prinzipien und Muster mitbringen.
 
